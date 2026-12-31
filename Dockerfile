@@ -1,7 +1,7 @@
 FROM rust:slim-bookworm AS rustbuilder
 # Can be a git tag or commit SHA
-# e85df3ddc52b528c7b9ddbdddf1941fec6d5f348 (2642.0)
-ARG MITHRIL_VERSION=e85df3ddc52b528c7b9ddbdddf1941fec6d5f348
+# bf2724d8e4f000b01814c84dbceb0ab25dca714c (2650.0)
+ARG MITHRIL_VERSION=bf2724d8e4f000b01814c84dbceb0ab25dca714c
 ENV MITHRIL_VERSION=${MITHRIL_VERSION}
 RUN apt-get update && apt-get install -y --no-install-recommends git make gcc libc6-dev
 WORKDIR /code
